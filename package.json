@@ -1,0 +1,56 @@
+{
+  "name": "siloworker-sdk",
+  "version": "1.0.0",
+  "description": "Official JavaScript/TypeScript SDK for SiloWorker workflow automation platform",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist/**/*",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "prepublishOnly": "npm run build",
+    "example": "node examples/basic.js"
+  },
+  "keywords": [
+    "workflow",
+    "automation",
+    "jobs",
+    "queue",
+    "background-jobs",
+    "siloworker",
+    "api",
+    "sdk",
+    "typescript",
+    "javascript"
+  ],
+  "author": "SiloWorker",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/siloworker/siloworker-js-sdk.git"
+  },
+  "homepage": "https://siloworker.dev",
+  "bugs": {
+    "url": "https://github.com/siloworker/siloworker-js-sdk/issues"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.0.0",
+    "@types/node": "^20.0.0",
+    "@types/node-fetch": "^2.6.13",
+    "jest": "^29.0.0",
+    "ts-jest": "^29.0.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "node-fetch": "^2.7.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
